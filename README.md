@@ -1,7 +1,7 @@
 # Paul O'Toole
 
 **Infrastructure, Security & Data Consultant**  
-potoole@nosignal.ie · Maynooth, Ireland.  
+potoole@moyglare.net · Maynooth, Ireland.  
 Available remotely across Ireland and the UK
 
 ---
@@ -20,7 +20,7 @@ Infrastructure covering virtualisation, networking, monitoring and self-hosted s
 
 **Monitoring.** LibreNMS across the whole fleet, Proxmox guests, personal laptops and network infrastructure (managed switches & APs), with port and sensor discovery and a custom dashboard.
 
-**External exposure.** Self-hosted services are published through Cloudflare Tunnel, with no open inbound ports on the WAN. blog.nosignal.ie and nosignal.ie are static Hugo sites served directly by Cloudflare Pages, outside the tunnel entirely. Cloudflare Access protects anything administrative.
+**External exposure.** Self-hosted services are published through Cloudflare Tunnel, with no open inbound ports on the WAN. The portfolio and blog are static Hugo sites served directly by Cloudflare Pages, outside the tunnel entirely. Cloudflare Access protects anything administrative.
 
 **Resilience.** Automated backups across all 13 guests, with retention and email notification per run.
 
