@@ -1,7 +1,7 @@
 # Paul O'Toole
 
 **Infrastructure, Security and Data Consultant**
-potoole@nosignal.ie · Maynooth, Ireland · Available remotely across Ireland and the UK
+potoole@moyglare.net · Maynooth, Ireland · Available remotely across Ireland and the UK
 
 ---
 
